@@ -19,6 +19,18 @@
             // They support inheritance which is essential for organizing complex related object hierarchies.
             //They use reference semantics avoiding the overhead of copying large amounts of data when passed around.
             #endregion
+
+            #region Q02
+            //Consider the following code:
+            //a) Which class is the parent class? 
+            // Answer ==> shipment class
+            //b) Which class is the child class?
+            // Answer ==> ExpressShipment class
+            //c) What members are inherited by ExpressShipment?
+            // Answer ==> The public property "TrackingCode"
+            //d) Why is inheritance better than duplicating the same code in multiple classes?
+            //because it centralizes shared behavior in a parent class so updates happen in one place instead of across many copies.
+            #endregion
         }
     }
 }
