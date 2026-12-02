@@ -31,6 +31,8 @@
             //d) Why is inheritance better than duplicating the same code in multiple classes?
             //because it centralizes shared behavior in a parent class so updates happen in one place instead of across many copies.
             #endregion
+
+            
         }
     }
 }
