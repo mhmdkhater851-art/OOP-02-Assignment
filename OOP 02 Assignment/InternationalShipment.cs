@@ -9,22 +9,21 @@ namespace OOP_02_Assignment
         private string? destinationcountry;
         private decimal customsfee;
 
-
-
-        public InternationalShipment(string? trackingCode, string? description, decimal weight, decimal deliveryFee, DeliveryAddress destination, string destinationcountry , decimal customsfee) : base(trackingCode, description, weight, deliveryFee, destination)
+        public InternationalShipment(string? trackingCode, string? description, decimal weight, decimal deliveryFee, DeliveryAddress destination, string destinationcountry, decimal customsfee)
+            : base(trackingCode, description, weight, deliveryFee, destination)
         {
             DestinationCountry = destinationcountry;
             CustomsFee = customsfee;
         }
 
-        public string DestinationCountry
+        public string? DestinationCountry
         {
-            get { return DestinationCountry; }
-            set 
+            get { return destinationcountry; }
+            set
             {
                 if (!string.IsNullOrWhiteSpace(value))
                 {
-                    DestinationCountry = value;
+                    destinationcountry = value;
                 }
                 else
                 {
@@ -33,15 +32,14 @@ namespace OOP_02_Assignment
             }
         }
 
-
         public decimal CustomsFee
         {
-            get { return CustomsFee; }
+            get { return customsfee; }
             set
             {
                 if (value >= 0)
                 {
-                    CustomsFee = value;
+                    customsfee = value;
                 }
                 else
                 {
@@ -52,9 +50,15 @@ namespace OOP_02_Assignment
 
         public override decimal EstimatedCost
         {
-            get { return DeliveryFee + (Weight * 5) +CustomsFee; }
+            get { return DeliveryFee + (Weight * 5) + CustomsFee; }
         }
 
-
+        public override void PrintShipment()
+        {
+            Console.WriteLine("\n InternationalShipment \n");
+            base.PrintShipment();
+            Console.WriteLine($" DestinationCountry: {DestinationCountry} \n CustomsFee: {CustomsFee} EGP");
+            Console.WriteLine("\n-----------------------------------------------\n");
+        }
     }
 }

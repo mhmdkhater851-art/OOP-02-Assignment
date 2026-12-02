@@ -38,14 +38,13 @@ namespace OOP_02_Assignment
             {
                 for (int i = 0; i < shipments.Length; i++)
                 {
-                    if (shipments[i].TrackingCode == trackingCode)
+                    if (shipments[i] != null && shipments[i].TrackingCode == trackingCode)
                     {
                         return shipments[i];
                     }
                 }
                 return default;
             }
-
         }
 
 
@@ -53,7 +52,7 @@ namespace OOP_02_Assignment
         {
             for (int i = 0; i < shipments.Length; i++)
             {
-                if (shipments[i].TrackingCode == null)
+                if (shipments[i]== null)
                 {
                     shipments[i] = newShipment;
                     return true;

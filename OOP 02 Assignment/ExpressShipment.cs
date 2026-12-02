@@ -34,6 +34,14 @@ namespace OOP_02_Assignment
         {
             get { return DeliveryFee + (Weight * 5) + ExtraFee; }
         }
+
+        public override void PrintShipment()
+        {
+            Console.WriteLine("\n ExpressShipment \n");
+            base.PrintShipment();
+            Console.WriteLine($" ExtraFee: {ExtraFee}");
+            Console.WriteLine("\n-----------------------------------------------\n");
+        }
     }
 
 }

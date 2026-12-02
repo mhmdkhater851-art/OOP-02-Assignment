@@ -109,9 +109,9 @@ namespace OOP_02_Assignment
             }
 
         }
-        public void PrintShipment()
+        public virtual void PrintShipment()
         {
-            Console.WriteLine($"---Tracking Code: {TrackingCode} Description: {Description} Weight: {Weight} KG Delivery Fee: {DeliveryFee} EGP Destination: {Destination.GetFullAddress()} Estimated Cost: {EstimatedCost} EGP");
+            Console.WriteLine($"---Tracking Code: {TrackingCode} \n Description: {Description} \n Weight: {Weight} \n KG Delivery Fee: {DeliveryFee} \n EGP Destination: {Destination.GetFullAddress()} \n Estimated Cost: {EstimatedCost} EGP");
         }
 
         #endregion

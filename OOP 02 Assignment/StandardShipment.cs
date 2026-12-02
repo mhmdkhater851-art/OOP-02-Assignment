@@ -14,5 +14,12 @@ namespace OOP_02_Assignment
         {
             
         }
+
+        public override void PrintShipment()
+        {
+            Console.WriteLine("\n StandardShipment \n");
+            base.PrintShipment();
+            Console.WriteLine("\n-----------------------------------------------\n");
+        }
     }
 }
